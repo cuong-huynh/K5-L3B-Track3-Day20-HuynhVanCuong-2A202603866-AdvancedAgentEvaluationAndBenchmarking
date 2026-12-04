@@ -1,0 +1,1 @@
+Run 0 (Local) pass^1=0.4300 and Run 3 (Ref) pass^1=0.9000, for a total gap of 47.00 percentage points (47 passes). Layer deltas: Δ_Harness=+0.2400 (51.1% of gap); Δ_Simulator=+0.0700 (14.9% of gap); Δ_Model=+0.1600 (34.0% of gap). Fixing the Harness layer is priority #1 because it has the largest |Δ|. Replication residual vs GV reference is 0 passes (+0.0000 pass^1).
